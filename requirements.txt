@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+aiogram>=3.0.0
+supabase
+python-dotenv
+httpx
+beautifulsoup4
+pydantic
